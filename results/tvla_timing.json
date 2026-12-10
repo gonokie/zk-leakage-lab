@@ -1,0 +1,41 @@
+[
+  {
+    "experiment": "Witness Prep: Naive Branching (Real vs Dummy)",
+    "samples_per_class": 250,
+    "real_mean_us": 148.70948799999996,
+    "real_std_us": 4.648803075415431,
+    "dummy_mean_us": 16.382344,
+    "dummy_std_us": 0.3824926406410698,
+    "welch_t": 448.55194514739463,
+    "abs_welch_t": 448.55194514739463,
+    "ks_statistic": 1.0,
+    "timing_auroc": 1.0,
+    "leakage_detected": true
+  },
+  {
+    "experiment": "Witness Prep: Constant-Shape Branchless (Real vs Dummy)",
+    "samples_per_class": 250,
+    "real_mean_us": 147.41046799999998,
+    "real_std_us": 3.204832134921907,
+    "dummy_mean_us": 147.23914,
+    "dummy_std_us": 2.646887770169238,
+    "welch_t": 0.6517253843329944,
+    "abs_welch_t": 0.6517253843329944,
+    "ks_statistic": 0.08800000000000002,
+    "timing_auroc": 0.50944,
+    "leakage_detected": false
+  },
+  {
+    "experiment": "Groth16 BN254 Constant-Shape Prover (Real vs Dummy)",
+    "samples_per_class": 14,
+    "real_mean_us": 42230.41057142856,
+    "real_std_us": 995.623033734208,
+    "dummy_mean_us": 41685.93742857142,
+    "dummy_std_us": 676.9655070565001,
+    "welch_t": 1.6920930863396322,
+    "abs_welch_t": 1.6920930863396322,
+    "ks_statistic": 0.4285714285714286,
+    "timing_auroc": 0.7193877551020408,
+    "leakage_detected": false
+  }
+]

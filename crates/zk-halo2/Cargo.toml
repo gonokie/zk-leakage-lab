@@ -1,0 +1,13 @@
+[package]
+name = "zk-halo2"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ff = { workspace = true }
+halo2_proofs = { workspace = true }
+pasta_curves = { workspace = true }
+rand = { workspace = true }
+rand_chacha = { workspace = true }
+serde = { workspace = true }

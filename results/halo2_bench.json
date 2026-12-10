@@ -1,0 +1,32 @@
+[
+  {
+    "backend": "Halo2 PLONKish IPA (Pasta, 8-bit lookups)",
+    "k_log2_rows": 10,
+    "domain_rows": 1024,
+    "trusted_setup_required": false,
+    "keygen_ms": 23.720792,
+    "mean_prove_ms": 120.29998340000002,
+    "mean_verify_ms": 2.2918915999999996,
+    "proof_bytes": 5152
+  },
+  {
+    "backend": "Halo2 PLONKish IPA (Pasta, 8-bit lookups)",
+    "k_log2_rows": 11,
+    "domain_rows": 2048,
+    "trusted_setup_required": false,
+    "keygen_ms": 36.532833000000004,
+    "mean_prove_ms": 176.0275584,
+    "mean_verify_ms": 3.1879497999999997,
+    "proof_bytes": 5216
+  },
+  {
+    "backend": "Halo2 PLONKish IPA (Pasta, 8-bit lookups)",
+    "k_log2_rows": 12,
+    "domain_rows": 4096,
+    "trusted_setup_required": false,
+    "keygen_ms": 66.09120899999999,
+    "mean_prove_ms": 283.9607918,
+    "mean_verify_ms": 4.929399999999999,
+    "proof_bytes": 5280
+  }
+]

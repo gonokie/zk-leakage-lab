@@ -1,0 +1,32 @@
+[
+  {
+    "protocol": "Naive Shielded (Unpadded, Unshaped)",
+    "total_frames": 3200,
+    "dummy_overhead_pct": 0.0,
+    "wire_bytes_std": 109.76539407271011,
+    "value_tier_acc_pct": 100.0,
+    "mutual_info_bits": 1.845315436608768,
+    "tier1_hub_auroc": 1.0,
+    "mean_smoothing_delay_ms": 0.0
+  },
+  {
+    "protocol": "Constant-Shape Padded (512B, Unshaped)",
+    "total_frames": 3200,
+    "dummy_overhead_pct": 0.0,
+    "wire_bytes_std": 0.0,
+    "value_tier_acc_pct": 55.46875,
+    "mutual_info_bits": 0.8496653871353225,
+    "tier1_hub_auroc": 1.0,
+    "mean_smoothing_delay_ms": 0.0
+  },
+  {
+    "protocol": "Constant-Rate Fixed-Batch Shaped (512B + Cover)",
+    "total_frames": 3440,
+    "dummy_overhead_pct": 6.976744186046512,
+    "wire_bytes_std": 0.0,
+    "value_tier_acc_pct": 36.953125,
+    "mutual_info_bits": 0.0,
+    "tier1_hub_auroc": 0.5,
+    "mean_smoothing_delay_ms": 7167.0809375
+  }
+]

@@ -1,0 +1,22 @@
+[package]
+name = "zk-leakage-lab"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "zk-leakage-lab"
+path = "src/main.rs"
+
+[dependencies]
+clap = { workspace = true }
+oblivious-netting = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sidechannel-harness = { workspace = true }
+zk-arkworks = { workspace = true }
+zk-common = { workspace = true }
+zk-halo2 = { workspace = true }
+zk-vdf-posw = { workspace = true }

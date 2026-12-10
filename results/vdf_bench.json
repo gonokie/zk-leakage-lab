@@ -1,0 +1,62 @@
+[
+  {
+    "scheme": "Pietrzak PoE (Recursive Halving)",
+    "modulus_bits": 1024,
+    "delay_t": 256,
+    "eval_ms": 0.23225,
+    "prove_ms": 1.042708,
+    "verify_ms": 0.7929999999999999,
+    "proof_bytes": 1024,
+    "verified": true
+  },
+  {
+    "scheme": "Wesolowski PoE (Single Element)",
+    "modulus_bits": 1024,
+    "delay_t": 256,
+    "eval_ms": 0.23225,
+    "prove_ms": 0.459583,
+    "verify_ms": 0.4095,
+    "proof_bytes": 128,
+    "verified": true
+  },
+  {
+    "scheme": "Pietrzak PoE (Recursive Halving)",
+    "modulus_bits": 1024,
+    "delay_t": 1024,
+    "eval_ms": 0.914833,
+    "prove_ms": 1.90275,
+    "verify_ms": 0.9869169999999999,
+    "proof_bytes": 1280,
+    "verified": true
+  },
+  {
+    "scheme": "Wesolowski PoE (Single Element)",
+    "modulus_bits": 1024,
+    "delay_t": 1024,
+    "eval_ms": 0.914833,
+    "prove_ms": 1.281791,
+    "verify_ms": 0.412459,
+    "proof_bytes": 128,
+    "verified": true
+  },
+  {
+    "scheme": "Pietrzak PoE (Recursive Halving)",
+    "modulus_bits": 1024,
+    "delay_t": 4096,
+    "eval_ms": 3.6865829999999997,
+    "prove_ms": 4.852417,
+    "verify_ms": 1.187291,
+    "proof_bytes": 1536,
+    "verified": true
+  },
+  {
+    "scheme": "Wesolowski PoE (Single Element)",
+    "modulus_bits": 1024,
+    "delay_t": 4096,
+    "eval_ms": 3.6865829999999997,
+    "prove_ms": 4.515292,
+    "verify_ms": 0.345791,
+    "proof_bytes": 128,
+    "verified": true
+  }
+]

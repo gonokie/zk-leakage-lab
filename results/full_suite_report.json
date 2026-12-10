@@ -1,0 +1,239 @@
+{
+  "arkworks_benchmarks": [
+    {
+      "backend": "Arkworks Groth16 (BN254, R1CS)",
+      "merkle_depth": 8,
+      "max_institutions": 256,
+      "num_constraints": 5885,
+      "setup_ms": 51.845124999999996,
+      "mean_prove_ms": 49.017542000000006,
+      "mean_verify_ms": 1.6494336,
+      "proof_bytes": 128,
+      "parallel_verify_tps": 6289.8743636907575
+    },
+    {
+      "backend": "Arkworks Groth16 (BN254, R1CS)",
+      "merkle_depth": 12,
+      "max_institutions": 4096,
+      "num_constraints": 7957,
+      "setup_ms": 39.365042,
+      "mean_prove_ms": 50.5329002,
+      "mean_verify_ms": 1.6369,
+      "proof_bytes": 128,
+      "parallel_verify_tps": 6282.979506687937
+    },
+    {
+      "backend": "Arkworks Groth16 (BN254, R1CS)",
+      "merkle_depth": 16,
+      "max_institutions": 65536,
+      "num_constraints": 10029,
+      "setup_ms": 50.557166,
+      "mean_prove_ms": 61.7040164,
+      "mean_verify_ms": 1.6163665999999999,
+      "proof_bytes": 128,
+      "parallel_verify_tps": 6267.290131466203
+    }
+  ],
+  "halo2_benchmarks": [
+    {
+      "backend": "Halo2 PLONKish IPA (Pasta, 8-bit lookups)",
+      "k_log2_rows": 10,
+      "domain_rows": 1024,
+      "trusted_setup_required": false,
+      "keygen_ms": 23.720792,
+      "mean_prove_ms": 120.29998340000002,
+      "mean_verify_ms": 2.2918915999999996,
+      "proof_bytes": 5152
+    },
+    {
+      "backend": "Halo2 PLONKish IPA (Pasta, 8-bit lookups)",
+      "k_log2_rows": 11,
+      "domain_rows": 2048,
+      "trusted_setup_required": false,
+      "keygen_ms": 36.532833000000004,
+      "mean_prove_ms": 176.0275584,
+      "mean_verify_ms": 3.1879497999999997,
+      "proof_bytes": 5216
+    },
+    {
+      "backend": "Halo2 PLONKish IPA (Pasta, 8-bit lookups)",
+      "k_log2_rows": 12,
+      "domain_rows": 4096,
+      "trusted_setup_required": false,
+      "keygen_ms": 66.09120899999999,
+      "mean_prove_ms": 283.9607918,
+      "mean_verify_ms": 4.929399999999999,
+      "proof_bytes": 5280
+    }
+  ],
+  "soundness_audit": [
+    {
+      "vuln_id": "VULN-R1CS-01",
+      "vulnerability_class": "BN254 finite-field underflow wrap-around (missing 64-bit range check)",
+      "vulnerable_constraints": 1,
+      "hardened_constraints": 196,
+      "forged_proof_accepted_on_vulnerable": true,
+      "forged_proof_rejected_on_hardened": true
+    },
+    {
+      "vuln_id": "VULN-R1CS-02",
+      "vulnerability_class": "Unconstrained dummy selector flag (is_dummy = 2 balance minting)",
+      "vulnerable_constraints": 2,
+      "hardened_constraints": 4,
+      "forged_proof_accepted_on_vulnerable": true,
+      "forged_proof_rejected_on_hardened": true
+    },
+    {
+      "vuln_id": "VULN-R1CS-03",
+      "vulnerability_class": "Unbound nullifier nonce (confidential double-spend forgery)",
+      "vulnerable_constraints": 514,
+      "hardened_constraints": 514,
+      "forged_proof_accepted_on_vulnerable": true,
+      "forged_proof_rejected_on_hardened": true
+    }
+  ],
+  "tvla_reports": [
+    {
+      "experiment": "Witness Prep: Naive Branching (Real vs Dummy)",
+      "samples_per_class": 250,
+      "real_mean_us": 148.70948799999996,
+      "real_std_us": 4.648803075415431,
+      "dummy_mean_us": 16.382344,
+      "dummy_std_us": 0.3824926406410698,
+      "welch_t": 448.55194514739463,
+      "abs_welch_t": 448.55194514739463,
+      "ks_statistic": 1.0,
+      "timing_auroc": 1.0,
+      "leakage_detected": true
+    },
+    {
+      "experiment": "Witness Prep: Constant-Shape Branchless (Real vs Dummy)",
+      "samples_per_class": 250,
+      "real_mean_us": 147.41046799999998,
+      "real_std_us": 3.204832134921907,
+      "dummy_mean_us": 147.23914,
+      "dummy_std_us": 2.646887770169238,
+      "welch_t": 0.6517253843329944,
+      "abs_welch_t": 0.6517253843329944,
+      "ks_statistic": 0.08800000000000002,
+      "timing_auroc": 0.50944,
+      "leakage_detected": false
+    },
+    {
+      "experiment": "Groth16 BN254 Constant-Shape Prover (Real vs Dummy)",
+      "samples_per_class": 14,
+      "real_mean_us": 42230.41057142856,
+      "real_std_us": 995.623033734208,
+      "dummy_mean_us": 41685.93742857142,
+      "dummy_std_us": 676.9655070565001,
+      "welch_t": 1.6920930863396322,
+      "abs_welch_t": 1.6920930863396322,
+      "ks_statistic": 0.4285714285714286,
+      "timing_auroc": 0.7193877551020408,
+      "leakage_detected": false
+    }
+  ],
+  "vdf_benchmarks": [
+    {
+      "scheme": "Pietrzak PoE (Recursive Halving)",
+      "modulus_bits": 1024,
+      "delay_t": 256,
+      "eval_ms": 0.23225,
+      "prove_ms": 1.042708,
+      "verify_ms": 0.7929999999999999,
+      "proof_bytes": 1024,
+      "verified": true
+    },
+    {
+      "scheme": "Wesolowski PoE (Single Element)",
+      "modulus_bits": 1024,
+      "delay_t": 256,
+      "eval_ms": 0.23225,
+      "prove_ms": 0.459583,
+      "verify_ms": 0.4095,
+      "proof_bytes": 128,
+      "verified": true
+    },
+    {
+      "scheme": "Pietrzak PoE (Recursive Halving)",
+      "modulus_bits": 1024,
+      "delay_t": 1024,
+      "eval_ms": 0.914833,
+      "prove_ms": 1.90275,
+      "verify_ms": 0.9869169999999999,
+      "proof_bytes": 1280,
+      "verified": true
+    },
+    {
+      "scheme": "Wesolowski PoE (Single Element)",
+      "modulus_bits": 1024,
+      "delay_t": 1024,
+      "eval_ms": 0.914833,
+      "prove_ms": 1.281791,
+      "verify_ms": 0.412459,
+      "proof_bytes": 128,
+      "verified": true
+    },
+    {
+      "scheme": "Pietrzak PoE (Recursive Halving)",
+      "modulus_bits": 1024,
+      "delay_t": 4096,
+      "eval_ms": 3.6865829999999997,
+      "prove_ms": 4.852417,
+      "verify_ms": 1.187291,
+      "proof_bytes": 1536,
+      "verified": true
+    },
+    {
+      "scheme": "Wesolowski PoE (Single Element)",
+      "modulus_bits": 1024,
+      "delay_t": 4096,
+      "eval_ms": 3.6865829999999997,
+      "prove_ms": 4.515292,
+      "verify_ms": 0.345791,
+      "proof_bytes": 128,
+      "verified": true
+    }
+  ],
+  "oblivious_netting": {
+    "num_institutions": 40,
+    "num_transactions": 3200,
+    "gross_settlement_volume": 5490519913,
+    "netted_settlement_volume": 2105378354,
+    "liquidity_savings_pct": 61.65429891229319,
+    "exact_match_with_plaintext": true,
+    "beaver_fee_check_exact": true
+  },
+  "leakage_evaluation": [
+    {
+      "protocol": "Naive Shielded (Unpadded, Unshaped)",
+      "total_frames": 3200,
+      "dummy_overhead_pct": 0.0,
+      "wire_bytes_std": 109.76539407271011,
+      "value_tier_acc_pct": 100.0,
+      "mutual_info_bits": 1.845315436608768,
+      "tier1_hub_auroc": 1.0,
+      "mean_smoothing_delay_ms": 0.0
+    },
+    {
+      "protocol": "Constant-Shape Padded (512B, Unshaped)",
+      "total_frames": 3200,
+      "dummy_overhead_pct": 0.0,
+      "wire_bytes_std": 0.0,
+      "value_tier_acc_pct": 55.46875,
+      "mutual_info_bits": 0.8496653871353225,
+      "tier1_hub_auroc": 1.0,
+      "mean_smoothing_delay_ms": 0.0
+    },
+    {
+      "protocol": "Constant-Rate Fixed-Batch Shaped (512B + Cover)",
+      "total_frames": 3440,
+      "dummy_overhead_pct": 6.976744186046512,
+      "wire_bytes_std": 0.0,
+      "value_tier_acc_pct": 36.953125,
+      "mutual_info_bits": 0.0,
+      "tier1_hub_auroc": 0.5,
+      "mean_smoothing_delay_ms": 7167.0809375
+    }
+  ]
+}

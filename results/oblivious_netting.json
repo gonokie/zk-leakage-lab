@@ -1,0 +1,9 @@
+{
+  "num_institutions": 40,
+  "num_transactions": 3200,
+  "gross_settlement_volume": 5490519913,
+  "netted_settlement_volume": 2105378354,
+  "liquidity_savings_pct": 61.65429891229319,
+  "exact_match_with_plaintext": true,
+  "beaver_fee_check_exact": true
+}

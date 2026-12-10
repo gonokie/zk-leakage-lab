@@ -1,0 +1,35 @@
+[
+  {
+    "backend": "Arkworks Groth16 (BN254, R1CS)",
+    "merkle_depth": 8,
+    "max_institutions": 256,
+    "num_constraints": 5885,
+    "setup_ms": 51.845124999999996,
+    "mean_prove_ms": 49.017542000000006,
+    "mean_verify_ms": 1.6494336,
+    "proof_bytes": 128,
+    "parallel_verify_tps": 6289.8743636907575
+  },
+  {
+    "backend": "Arkworks Groth16 (BN254, R1CS)",
+    "merkle_depth": 12,
+    "max_institutions": 4096,
+    "num_constraints": 7957,
+    "setup_ms": 39.365042,
+    "mean_prove_ms": 50.5329002,
+    "mean_verify_ms": 1.6369,
+    "proof_bytes": 128,
+    "parallel_verify_tps": 6282.979506687937
+  },
+  {
+    "backend": "Arkworks Groth16 (BN254, R1CS)",
+    "merkle_depth": 16,
+    "max_institutions": 65536,
+    "num_constraints": 10029,
+    "setup_ms": 50.557166,
+    "mean_prove_ms": 61.7040164,
+    "mean_verify_ms": 1.6163665999999999,
+    "proof_bytes": 128,
+    "parallel_verify_tps": 6267.290131466203
+  }
+]

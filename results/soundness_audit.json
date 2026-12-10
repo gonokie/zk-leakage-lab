@@ -1,0 +1,26 @@
+[
+  {
+    "vuln_id": "VULN-R1CS-01",
+    "vulnerability_class": "BN254 finite-field underflow wrap-around (missing 64-bit range check)",
+    "vulnerable_constraints": 1,
+    "hardened_constraints": 196,
+    "forged_proof_accepted_on_vulnerable": true,
+    "forged_proof_rejected_on_hardened": true
+  },
+  {
+    "vuln_id": "VULN-R1CS-02",
+    "vulnerability_class": "Unconstrained dummy selector flag (is_dummy = 2 balance minting)",
+    "vulnerable_constraints": 2,
+    "hardened_constraints": 4,
+    "forged_proof_accepted_on_vulnerable": true,
+    "forged_proof_rejected_on_hardened": true
+  },
+  {
+    "vuln_id": "VULN-R1CS-03",
+    "vulnerability_class": "Unbound nullifier nonce (confidential double-spend forgery)",
+    "vulnerable_constraints": 514,
+    "hardened_constraints": 514,
+    "forged_proof_accepted_on_vulnerable": true,
+    "forged_proof_rejected_on_hardened": true
+  }
+]
